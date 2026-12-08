@@ -149,8 +149,6 @@ CHECKS = [
     ("chạy thử main.py với các thao tác mẫu", check_cli),
 ]
 
-
-# Các phím mục cuối tự gõ vào main.py, theo thứ tự (chuỗi rỗng là bấm Enter không nhập gì).
 KEYS = [
     '1',
     '1',
